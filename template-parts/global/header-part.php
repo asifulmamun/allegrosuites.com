@@ -37,7 +37,7 @@ ob_start();
                                 <span class="sr-only">Toggle navigation</span>
                                 <span class="glyphicon glyphicon-menu-hamburger" aria-hidden="true"></span>
                             </button>
-                            <a class="navbar-brand hidden-md hidden-sm hidden-lg" href=""><i
+                            <a class="navbar-brand hidden-md hidden-sm hidden-lg" href="<?php echo esc_url( home_url( '/' ) ); ?>"><i
                                     class="fa fa-home"></i></a>
                         </div>
                         <?php

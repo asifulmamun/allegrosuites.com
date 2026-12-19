@@ -199,7 +199,7 @@ add_action( 'widgets_init', 'allegrosuites_widgets_init' );
 function allegrosuites_scripts() {
 	wp_enqueue_style( 'allegrosuites-style', get_stylesheet_uri(), array(), _S_VERSION );
 	wp_style_add_data( 'allegrosuites-style', 'rtl', 'replace' );
-	wp_enqueue_style( 'bootstrap', 'https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css', array(), _S_VERSION );
+	wp_enqueue_style( 'bootstrap', 'https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css', array(), _S_VERSION );
 
 	
     wp_deregister_script('jquery'); // Deregister the default jQuery
@@ -208,7 +208,7 @@ function allegrosuites_scripts() {
 
 	wp_enqueue_script( 'allegrosuites-navigation', get_template_directory_uri() . '/js/navigation.js', array(), _S_VERSION, true );
 	wp_enqueue_script( 'fontawesome', 'https://kit.fontawesome.com/95c622a962.js', array(), _S_VERSION, true );
-	wp_enqueue_script( 'bootstrap', 'https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js', array(), _S_VERSION, true );
+	wp_enqueue_script( 'bootstrap', 'https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js', array( 'jquery' ), _S_VERSION, true );
 
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
 		wp_enqueue_script( 'comment-reply' );

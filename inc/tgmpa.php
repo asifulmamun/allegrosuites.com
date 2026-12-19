@@ -2,9 +2,9 @@
 
 require_once get_template_directory() . '/inc/class-tgm-plugin-activation.php';
 
-add_action('tgmpa_register', 'my_theme_register_required_plugins');
+add_action('tgmpa_register', 'allegrosuites_register_required_plugins');
 
-function my_theme_register_required_plugins() {
+function allegrosuites_register_required_plugins() {
     $plugins = array(
         /* array(
             'name'      => 'Advanced Custom Fields', // The plugin name
